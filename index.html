@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — IT Professional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Fraunces:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.16.0/devicon.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="bg3d" aria-hidden="true"></canvas>
+
+<div class="page-loader" id="pageLoader" aria-hidden="true">
+  <svg class="loader-mark" viewBox="0 0 64 64" width="52" height="52" fill="none">
+    <path d="M32 6 L32 22 M32 42 L32 58 M6 32 L22 32 M42 32 L58 32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="32" cy="32" r="10" stroke="currentColor" stroke-width="3"/>
+  </svg>
+  <div class="loader-bar"><span></span></div>
+</div>
+
+<nav class="progress-dots" id="progressDots" aria-label="Section navigation">
+  <a href="#profile" class="progress-dot" data-section="profile" aria-label="Profile"></a>
+  <a href="#projects" class="progress-dot" data-section="projects" aria-label="Projects"></a>
+  <a href="#skills" class="progress-dot" data-section="skills" aria-label="Skills"></a>
+  <a href="#education" class="progress-dot" data-section="education" aria-label="Education"></a>
+  <a href="#contact" class="progress-dot" data-section="contact" aria-label="Contact"></a>
+</nav>
+
+<div class="page-transition" id="pageTransition" aria-hidden="true">
+  <div class="pt-shape" id="ptShape"></div>
+  <div class="pt-shape-2" id="ptShape2"></div>
+  <div class="pt-squares" id="ptSquares">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <div class="pt-rings" id="ptRings">
+    <span></span><span></span><span></span>
+  </div>
+  <div class="pt-stripes-group" id="ptStripes">
+    <span></span><span></span><span></span><span></span>
+  </div>
+  <div class="pt-content" id="ptContent">
+    <span class="pt-index" id="ptIndex"></span>
+    <div class="pt-label-wrap">
+      <div class="pt-label" id="ptLabel"></div>
+      <span class="pt-sub" id="ptSub"></span>
+    </div>
+  </div>
+</div>
+
+<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<nav class="navbar" id="navbar">
+  <a href="#home" class="nav-logo">FD<span>.</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#profile" class="nav-link">Profile</a></li>
+    <li><a href="#projects" class="nav-link">Projects</a></li>
+    <li><a href="#skills" class="nav-link">Skills</a></li>
+    <li><a href="#education" class="nav-link">Education</a></li>
+    <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<main id="home">
+
+  <!-- ===================== PROFILE — BENTO ===================== -->
+  <section id="profile" class="section profile-section">
+    <div class="bg-shapes" aria-hidden="true">
+      <span class="shape shape-ring sh-1"></span>
+      <span class="shape shape-square sh-2"></span>
+      <span class="shape shape-plus sh-3"></span>
+      <span class="shape shape-dot sh-4"></span>
+      <span class="shape shape-triangle sh-5"></span>
+    </div>
+    <p class="eyebrow reveal">Profile</p>
+    <div class="bento-grid reveal">
+
+      <div class="bento-cell reveal-item bento-photo">
+        <svg class="hero-circuit" viewBox="0 0 240 240" preserveAspectRatio="none" aria-hidden="true">
+          <path class="circuit-path" d="M0 36 H54 L76 58 V112 L98 134 H178 L202 158 V240" />
+          <circle class="circuit-node" cx="54" cy="36" r="4"/>
+          <circle class="circuit-node" cx="76" cy="58" r="4"/>
+          <circle class="circuit-node" cx="98" cy="134" r="4"/>
+          <circle class="circuit-node" cx="202" cy="158" r="4"/>
+        </svg>
+        <div class="photo-frame">
+          <img src="images/fjd.jpg" alt="Photo of Francis Jill R. Damian" class="profile-photo">
+        </div>
+        <div class="status-pill"><span class="dot"></span>Open to work</div>
+      </div>
+
+      <div class="bento-cell reveal-item bento-intro">
+        <h1>Hi, I'm <span class="accent-text">Francis Jill R. Damian</span><span class="terminal-cursor" aria-hidden="true">_</span></h1>
+        <p class="role-line">Web Developer</p>
+        <p class="bio-text">Motivated Computer Engineering graduate with expertise in full-stack web development, software development, and AI/ML. Skilled in building scalable web applications and intelligent systems using modern technologies. Strong problem-solving, attention to detail, and a passion for delivering high-quality solutions while continuously growing as a software engineer.</p>
+      </div>
+
+      <div class="bento-cell reveal-item bento-objective">
+        <span class="cell-label">Career Objective</span>
+        <p>To grow as a Web Developer on a team that values craftsmanship — applying my foundation in web development, data structures, and AI to ship products that solve real problems.</p>
+      </div>
+
+      <div class="bento-cell reveal-item bento-stat">
+        <span class="stat-number" data-count="3">0</span>
+        <span class="stat-label">Projects Built</span>
+      </div>
+
+      <div class="bento-cell reveal-item bento-stat">
+        <span class="stat-number" data-count="4">0</span>
+        <span class="stat-label">Years Learning</span>
+      </div>
+
+      <div class="bento-cell reveal-item bento-focus">
+        <span class="cell-label">Currently Focused On</span>
+        <div class="focus-tags">
+          <span>Web Dev</span><span>Machine Learning</span><span>Embedded Systems</span><span>Junior AI/ML Developer</span><span>Technical Support</span>
+        </div>
+      </div>
+
+      <div class="bento-cell reveal-item bento-cta-cell">
+        <a href="#contact" class="btn btn-primary">Let's talk <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="#projects" class="btn btn-ghost">View work</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS — CARDS ===================== -->
+  <section id="projects" class="section projects-section">
+    <div class="bg-shapes" aria-hidden="true">
+      <span class="shape shape-square sh-6"></span>
+      <span class="shape shape-ring sh-7"></span>
+      <span class="shape shape-dot sh-8"></span>
+      <span class="shape shape-cross sh-9"></span>
+    </div>
+    <p class="eyebrow reveal">Projects</p>
+    <h2 class="section-title reveal">Selected <span class="accent-word">Work</span></h2>
+    <p class="section-sub reveal">A few things I've built, end to end. Each card links out to the live repo or demo.</p>
+
+    <div class="project-grid reveal">
+
+      <article class="project-card reveal-item">
+        <div class="project-thumb" data-tone="1"><span class="thumb-grid"></span><span class="thumb-mark">01</span>
+        </div>
+        <div class="project-body">
+          <h3>Deep Learning Eye Disease Detection System</h3>
+          <p>Developed a deep learning-based AI system to detect eye diseases from medical images. Utilized Python with TensorFlow and OpenCV for model development, image preprocessing, and feature extraction. Deployed as a web application, enabling accessible and user-friendly screening.</p>
+          <div class="tech-row">
+            <span>Python</span><span>Flask</span><span>MongoDB</span><span>HTML &amp; CSS</span>
+          </div>
+        </div>
+        <a class="project-link" href="https://eyediseases-cataract-pterygium.onrender.com" target="_blank" rel="noopener">
+          <span>View project</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </article>
+
+      <article class="project-card reveal-item">
+        <div class="project-thumb" data-tone="2"><span class="thumb-grid"></span><span class="thumb-mark">02</span>
+        </div>
+        <div class="project-body">
+          <h3>IT Asset Management System</h3>
+          <p>An IT Asset Management System designed to efficiently track, manage, and maintain an organization's IT hardware and software throughout their lifecycle.</p>
+          <div class="tech-row">
+            <span>Python</span><span>MySQL</span><span>Flask</span><span>HTML &amp; CSS</span>
+          </div>
+        </div>
+        <a class="project-link" href="https://sizz1212.github.io/IT-ASSET-MANAGEMENT-SYSTEM/" target="_blank" rel="noopener">
+          <span>View project</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </article>
+
+      <article class="project-card reveal-item">
+        <div class="project-thumb" data-tone="3"><span class="thumb-grid"></span><span class="thumb-mark">03</span>
+        </div>
+        <div class="project-body">
+          <h3>Clothing Brand</h3>
+          <p>A clothing brand website designed to showcase products, strengthen brand identity, and provide customers with a seamless online shopping experience.</p>
+          <div class="tech-row">
+            <span>CSS</span><span>HTML</span>
+          </div>
+        </div>
+        <a class="project-link" href="https://sizz1212.github.io/CLOTHING-BRAND---FJD/" target="_blank" rel="noopener">
+          <span>View project</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </article>
+
+      <article class="project-card project-card-add reveal-item">
+        <div class="add-inner">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 6v16M6 14h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Add your next project</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills" class="section skills-section">
+    <div class="bg-shapes" aria-hidden="true">
+      <span class="shape shape-triangle sh-10"></span>
+      <span class="shape shape-plus sh-11"></span>
+      <span class="shape shape-ring sh-12"></span>
+    </div>
+    <p class="eyebrow reveal">Skills</p>
+    <h2 class="section-title reveal">What I <span class="accent-word">Work With</span></h2>
+    <p class="section-sub reveal">Grouped by where each tool shows up in my process.</p>
+
+    <div class="skills-tabs reveal" role="tablist">
+      <button class="tab-btn active" data-target="all">All</button>
+      <button class="tab-btn" data-target="frontend">Frontend</button>
+      <button class="tab-btn" data-target="backend">Backend</button>
+      <button class="tab-btn" data-target="ai">AI / ML</button>
+      <button class="tab-btn" data-target="tools">Tools &amp; Systems</button>
+      <button class="tab-btn" data-target="core">Core Concepts</button>
+    </div>
+
+    <div class="skills-board reveal">
+
+      <div class="skill-group" data-group="frontend">
+        <h3 class="group-title"><span class="group-dot dot-frontend"></span>Frontend / Web Development</h3>
+        <div class="skill-chip-row">
+          <div class="skill-chip reveal-item"><i class="devicon-html5-plain colored"></i><span>HTML</span></div>
+          <div class="skill-chip reveal-item"><i class="devicon-css3-plain colored"></i><span>CSS</span></div>
+          <div class="skill-chip reveal-item"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group" data-group="backend">
+        <h3 class="group-title"><span class="group-dot dot-backend"></span>Backend / Web Development</h3>
+        <div class="skill-chip-row">
+          <div class="skill-chip reveal-item"><i class="devicon-java-plain colored"></i><span>Java</span></div>
+          <div class="skill-chip reveal-item"><i class="devicon-python-plain colored"></i><span>Python</span></div>
+          <div class="skill-chip reveal-item"><i class="devicon-cplusplus-plain colored"></i><span>C++</span></div>
+          <div class="skill-chip reveal-item"><i class="skill-glyph">DB</i><span>Database Integration</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group" data-group="ai">
+        <h3 class="group-title"><span class="group-dot dot-ai"></span>AI / Machine Learning</h3>
+        <div class="skill-chip-row">
+          <div class="skill-chip reveal-item"><i class="devicon-tensorflow-original colored"></i><span>TensorFlow</span></div>
+          <div class="skill-chip reveal-item"><i class="devicon-opencv-plain colored"></i><span>OpenCV</span></div>
+          <div class="skill-chip reveal-item"><i class="skill-glyph">ML</i><span>Model Development</span></div>
+          <div class="skill-chip reveal-item"><i class="skill-glyph">DP</i><span>Data Preprocessing</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group" data-group="tools">
+        <h3 class="group-title"><span class="group-dot dot-tools"></span>Tools &amp; Systems</h3>
+        <div class="skill-chip-row">
+          <div class="skill-chip reveal-item"><i class="devicon-git-plain colored"></i><span>Git</span></div>
+          <div class="skill-chip reveal-item"><i class="devicon-github-original colored"></i><span>GitHub</span></div>
+          <div class="skill-chip reveal-item"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+          <div class="skill-chip reveal-item"><i class="devicon-mongodb-plain colored"></i><span>MongoDB</span></div>
+          <div class="skill-chip reveal-item"><i class="devicon-arduino-plain colored"></i><span>Arduino</span></div>
+          <div class="skill-chip reveal-item"><i class="devicon-raspberrypi-line colored"></i><span>Raspberry Pi</span></div>
+          <div class="skill-chip reveal-item"><i class="skill-glyph">⚙</i><span>System Troubleshooting</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group" data-group="core">
+        <h3 class="group-title"><span class="group-dot dot-core"></span>Core Concepts</h3>
+        <div class="skill-chip-row">
+          <div class="skill-chip reveal-item"><i class="skill-glyph">OOP</i><span>Object-Oriented Programming</span></div>
+          <div class="skill-chip reveal-item"><i class="skill-glyph">DSA</i><span>Data Structures &amp; Algorithms</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION — DIAMOND / SQUARE ===================== -->
+  <section id="education" class="section education-section">
+    <div class="bg-shapes" aria-hidden="true">
+      <span class="shape shape-dot sh-13"></span>
+      <span class="shape shape-square sh-14"></span>
+      <span class="shape shape-cross sh-15"></span>
+    </div>
+    <p class="eyebrow reveal">Education</p>
+    <h2 class="section-title reveal">Academic <span class="accent-word">Background</span></h2>
+
+    <div class="edu-grid reveal" id="eduGrid">
+      <svg class="edu-connector" id="eduConnector" aria-hidden="true"></svg>
+
+      <div class="edu-node edu-diamond reveal-item" tabindex="0">
+        <div class="edu-diamond-inner">
+          <span class="edu-kicker">Degree</span>
+          <h3>Bachelor of Science in Computer Engineering</h3>
+          <p class="edu-org">University of Rizal System - Morong</p>
+          <p class="edu-date">2022 — 2026</p>
+        </div>
+      </div>
+
+      <div class="edu-node edu-square reveal-item">
+        <span class="edu-kicker">Certification</span>
+        <h4>AI For Everyone - Coursera</h4>
+        <p class="edu-date">2025</p>
+      </div>
+
+      <div class="edu-node edu-square reveal-item">
+        <span class="edu-kicker">Certification</span>
+        <h4>Deep Learning Specialization</h4>
+        <p class="edu-date">2025</p>
+      </div>
+
+      <div class="edu-node edu-square reveal-item">
+        <span class="edu-kicker">Certification</span>
+        <h4>Front-End Web Development with React</h4>
+        <p class="edu-date">2025</p>
+      </div>
+
+      <div class="edu-node edu-square reveal-item">
+        <span class="edu-kicker">Certification</span>
+        <h4>TensorFlow Developer Certificate</h4>
+        <p class="edu-date">2025</p>
+      </div>
+
+      <div class="edu-node edu-square edu-add reveal-item">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 5v12M5 11h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <span>Add credential</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="section contact-section">
+    <div class="bg-shapes" aria-hidden="true">
+      <span class="shape shape-ring sh-16"></span>
+      <span class="shape shape-plus sh-17"></span>
+    </div>
+    <div class="contact-wrap reveal">
+
+      <div class="contact-info">
+        <p class="eyebrow">Contact</p>
+        <h2 class="section-title">Let's build <span class="accent-word">something.</span></h2>
+        <p class="section-sub">Have a role, a project, or just a question? My inbox is open.</p>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 4h14v10H2V4z" stroke="currentColor" stroke-width="1.4"/><path d="M2.5 4.5L9 10l6.5-5.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>
+            <a href="mailto:francisdamian20@gmail.com">francisdamian20@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 2.5c-1 0-1.5.5-1.5 1.5 0 6.5 5 11.5 11.5 11.5 1 0 1.5-.5 1.5-1.5v-2l-3.5-1-1 1.2c-1.8-.9-3.4-2.5-4.3-4.3L7.9 6.4l-1-3.5H4z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></span>
+            <a href="tel:+639755651343">+63 975 565 1343</a>
+          </li>
+          <li>
+            <span class="contact-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="1.4"/><path d="M2 9h14M9 2c2 2 2 12 0 14M9 2c-2 2-2 12 0 14" stroke="currentColor" stroke-width="1.2"/></svg></span>
+            <span>Binangonan Rizal, Philippines</span>
+          </li>
+        </ul>
+
+        <div class="social-row">
+            <a href="https://github.com/sizz1212"
+             target="_blank"
+             rel="noopener"
+             class="social-pill"
+             aria-label="GitHub">
+            <i class="devicon-github-original"></i>GitHub
+           </a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@email.com" required>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+        </div>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about it..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit">
+          <span class="btn-text">Send message</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </form>
+
+    </div>
+
+    <footer class="footer">
+      <p>Built &amp; designed by Francis Jill R. Damian — © <span id="year"></span></p>
+    </footer>
+  </section>
+
+</main>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 10l5-5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/bg3d.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
